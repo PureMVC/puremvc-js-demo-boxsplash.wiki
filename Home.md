@@ -9,4 +9,4 @@ Production (Branch extjs = ExtJS 3, branch extjs4 = ExtJS 4)
 
 ## Platforms / Technologies
 * JavaScript 1.5, DOM, CSS
-* ExtJS 4
+* [ExtJS 4](http://www.sencha.com/)
