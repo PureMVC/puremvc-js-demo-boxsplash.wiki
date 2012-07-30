@@ -5,7 +5,7 @@ This demo illustrates a pure JavaScript / CSS application that creates a variabl
 * [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
 
 ## Status
-Production (Branch extjs = ExtJS 3, branch extjs4 = ExtJS 4)
+Production
 
 ## Platforms / Technologies
 * JavaScript 1.5, DOM, CSS
