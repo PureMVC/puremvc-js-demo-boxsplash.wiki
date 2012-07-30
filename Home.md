@@ -1,8 +1,7 @@
 ## [PureMVC JavaScript](https://github.com/PureMVC/puremvc-js-multicore-framework/wiki) Demo - Box Splash
 This demo illustrates a pure JavaScript / CSS application that creates a variable number of colored boxes in a 3D cloud, which rotates in the direction of your cursor movement. It is a tangible test of a browser's JavaScript execution efficiency.
 
-* [Live Demo](http://puremvc.org/pages/demos/JS/Demo_JS_BoxSplash/extjs4)
-* [API Docs](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_BoxSplash/extjs4&desc=PureMVC%20JavaScript%20Demo:%20Box%20Splash)
+* [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_BoxSplash/extjs4&desc=PureMVC%20JavaScript%20Demo:%20Box%20Splash)
 * [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
 
 ## Status
