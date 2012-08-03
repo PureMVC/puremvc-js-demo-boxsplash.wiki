@@ -8,5 +8,5 @@ This demo illustrates a pure JavaScript / CSS application that creates a variabl
 Production - [Version 2.0](https://github.com/PureMVC/puremvc-js-demo-boxsplash/blob/master/version.txt)
 
 ## Platforms / Technologies
-* JavaScript 1.5, DOM, CSS
+* [JavaScript](http://en.wikipedia.org/wiki/JavaScript)
 * [ExtJS 4](http://www.sencha.com/)
