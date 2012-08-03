@@ -5,7 +5,7 @@ This demo illustrates a pure JavaScript / CSS application that creates a variabl
 * [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
 
 ## Status
-Production
+Production - [Version 2.0](https://github.com/PureMVC/puremvc-js-demo-boxsplash/blob/master/version.txt)
 
 ## Platforms / Technologies
 * JavaScript 1.5, DOM, CSS
