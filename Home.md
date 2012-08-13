@@ -4,6 +4,9 @@ This demo illustrates a pure JavaScript / CSS application that creates a variabl
 * [Live Demo](http://darkstar.puremvc.org/content_header.html?url=http://puremvc.org/pages/demos/JS/Demo_JS_BoxSplash/extjs4&desc=PureMVC%20JavaScript%20Demo:%20Box%20Splash)
 * [Discussion](http://forums.puremvc.org/index.php?topic=1638.0)
 
+## Screenshot
+![PureMVC JavaScript Demo: Box Splash](http://puremvc.org/pages/images/screenshots/PureMVC-Shot-JS-BoxSplash.png)
+
 ## Status
 Production - [Version 2.0](https://github.com/PureMVC/puremvc-js-demo-boxsplash/blob/master/version.txt)
 
