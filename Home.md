@@ -17,7 +17,7 @@ Production - [Version 2.0](https://github.com/PureMVC/puremvc-js-demo-boxsplash/
 * [ExtJS 4](http://www.sencha.com/)
 
 ## License
-* PureMVC/ExtJS Javascript Demo - Box Splash (Ported) - Copyright © 2012 Tony DeFusco 
+* PureMVC Javascript Demo - Box Splash - Copyright © 2012 Justin Wilaby, Tony DeFusco 
 * PureMVC - Copyright © 2006-2012 Futurescale, Inc.
 * All rights reserved.
 
